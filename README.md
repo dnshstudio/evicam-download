@@ -44,7 +44,7 @@ your phone to your computer, encrypted.
 - **Only the phone can turn the camera on.** The computer can ask, never start it.
 - The eye shows the truth: closed when nobody can see you, **orange** while the camera is on.
 - Encrypted from phone to computer, on your local network. Nothing is sent to DNSH Studio.
-- No account, no advertising, no tracking. [Privacy policy](PRIVACY.md) · [Terms](TERMS.md)
+- No account, no advertising, no tracking. [Privacy policy](PRIVACY.md) · [Terms](TERMS.md) · [Licence](LICENSE)
 
 ## Before you download
 
@@ -73,7 +73,7 @@ No. It goes from your phone to your computer on your local network, encrypted. W
 picture afterwards is up to that app.
 
 ### Which apps can use it?
-It is a normal Windows camera, so apps that let you choose a camera should list it. So far we have checked it in
+It is a normal Windows camera, so apps that let you choose a camera should list it. So far we have checked an earlier build in
 OBS Studio and Chrome, with a test picture. Zoom, Teams and others are not checked by us yet.
 
 ### Does it work with an iPhone, a Mac or Windows 10?
