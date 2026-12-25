@@ -1,0 +1,25 @@
+name: Something does not work
+description: Tell us what went wrong
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Please leave out names, addresses, pairing codes, pictures of people and anything else private.
+  - type: textarea
+    id: what
+    attributes: {label: "What happened?", description: "What did you do, and what did you expect?"}
+    validations: {required: true}
+  - type: input
+    id: phone
+    attributes: {label: Phone and Android version}
+    validations: {required: true}
+  - type: input
+    id: app
+    attributes: {label: "Where did you use the camera?", description: "For example OBS Studio, Zoom or the Windows Camera app"}
+  - type: dropdown
+    id: link
+    attributes: {label: Connection, options: [Same Wi-Fi, The phone's hotspot, It does not connect]}
+    validations: {required: true}
+  - type: input
+    id: version
+    attributes: {label: EviCam version, placeholder: "1.0.0"}

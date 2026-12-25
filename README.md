@@ -44,7 +44,7 @@ your phone to your computer, encrypted.
 - **Only the phone can turn the camera on.** The computer can ask, never start it.
 - The eye shows the truth: closed when nobody can see you, **orange** while the camera is on.
 - Encrypted from phone to computer, on your local network. Nothing is sent to DNSH Studio.
-- No account, no advertising, no tracking. [Privacy policy](PRIVACY.md) · [Terms](TERMS.md) · [Licence](LICENSE)
+- No account, no advertising, no tracking. [Privacy policy](PRIVACY.md) · [Terms](TERMS.md) · [Licence](LICENSE) · [Open-source parts](legal/licences.txt)
 
 ## Before you download
 
